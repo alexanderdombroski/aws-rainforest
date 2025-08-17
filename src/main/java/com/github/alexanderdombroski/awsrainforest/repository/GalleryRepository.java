@@ -6,6 +6,7 @@ import com.github.alexanderdombroski.awsrainforest.model.gallery.GalleryImage;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Repository;
 import software.amazon.awssdk.core.ResponseInputStream;
+import software.amazon.awssdk.core.sync.RequestBody;
 import software.amazon.awssdk.services.dynamodb.DynamoDbClient;
 import software.amazon.awssdk.services.s3.S3Client;
 import software.amazon.awssdk.services.s3.model.*;
@@ -14,6 +15,8 @@ import software.amazon.awssdk.services.s3.presigner.model.GetObjectPresignReques
 
 import java.net.URL;
 import java.time.Duration;
+import java.util.List;
+import java.util.stream.Collectors;
 
 @Repository
 public class GalleryRepository {
@@ -62,4 +65,25 @@ public class GalleryRepository {
         return presignedUrl.toString();
     }
 
+    public List<String> getAllGalleryImageUrls() {
+        ListObjectsV2Request req = ListObjectsV2Request.builder().bucket(bucketName).build();
+
+        return s3Client.listObjectsV2(req).contents().stream().map(S3Object::key).map(key -> {
+            GetObjectRequest getObjectRequest = GetObjectRequest.builder()
+                    .bucket(bucketName)
+                    .key(key)
+                    .build();
+
+            GetObjectPresignRequest signedReq = GetObjectPresignRequest.builder()
+                    .getObjectRequest(getObjectRequest)
+                    .signatureDuration(Duration.ofMinutes(10))
+                    .build();
+            return this.s3Presigner.presignGetObject(signedReq).url().toString();
+        }).toList();
+    }
+
+    public void AddGalleryImage(GalleryImage galleryImage) {
+        PutObjectRequest req = PutObjectRequest.builder().bucket(bucketName).key(galleryImage.getId()).contentType(galleryImage.getContentType()).build();
+        this.s3Client.putObject(req, RequestBody.fromBytes(galleryImage.getContent()));
+    }
 }
