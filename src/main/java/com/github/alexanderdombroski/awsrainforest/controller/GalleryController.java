@@ -4,10 +4,12 @@ import com.github.alexanderdombroski.awsrainforest.model.gallery.Gallery;
 import com.github.alexanderdombroski.awsrainforest.model.gallery.GalleryImage;
 import com.github.alexanderdombroski.awsrainforest.service.GalleryService;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.web.multipart.MultipartFile;
 
 import java.util.List;
 
 @RestController
+@CrossOrigin(origins = "http://127.0.0.1:5173")
 @RequestMapping("/gallery")
 public class GalleryController {
 
@@ -37,8 +39,8 @@ public class GalleryController {
         return galleryService.getGalleryImageUrl(galleryImageId, expiresIn);
     }
 
-    @PostMapping("/")
-    public void addGalleryImage(@RequestBody GalleryImage galleryImage) {
-        galleryService.AddGalleryImage(galleryImage);
+    @PostMapping
+    public void addGalleryImage(@RequestParam("image") MultipartFile file) {
+        galleryService.AddGalleryImage(file);
     }
 }

@@ -7,3 +7,19 @@ export async function fetchData(endpoint: string) {
   }
   return response.json();
 }
+
+export async function postData(endpoint: string, data: FormData) {
+  const response = await fetch(`${API_URL}/${endpoint}`, {
+    method: "POST",
+    body: data,
+  });
+  if (!response.ok) {
+    throw new Error(`Fetch error: ${response.status}`);
+  }
+  if (response.headers.get("Content-Type")?.includes("application/json")) {
+    return response.json();
+  }
+
+  // Otherwise, just return null
+  return null;
+}

@@ -10,7 +10,6 @@ import lombok.NoArgsConstructor;
 public class GalleryImage {
     private String id;
     private String filename;
-    private String url;
     private long size;
     private String contentType;
     private byte[] content;

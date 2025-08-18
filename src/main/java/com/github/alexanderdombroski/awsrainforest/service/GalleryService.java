@@ -4,6 +4,7 @@ import com.github.alexanderdombroski.awsrainforest.model.gallery.GalleryImage;
 import com.github.alexanderdombroski.awsrainforest.repository.GalleryRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.multipart.MultipartFile;
 
 import java.util.List;
 import java.util.UUID;
@@ -24,9 +25,18 @@ public class GalleryService {
         return this.galleryRepository.getGalleryImageUrl(galleryImageId, expiresIn);
     }
 
-    public void AddGalleryImage(GalleryImage galleryImage) {
+    public void AddGalleryImage(MultipartFile file) {
+        var galleryImage = new GalleryImage();
         galleryImage.setId(UUID.randomUUID().toString());
-        this.galleryRepository.AddGalleryImage(galleryImage);
+        galleryImage.setContentType(file.getContentType());
+        try {
+            byte[] bytes = file.getBytes();
+            galleryImage.setContent(bytes);
+            galleryImage.setSize(bytes.length);
+            this.galleryRepository.AddGalleryImage(galleryImage);
+        } catch (Exception e) {
+            throw new RuntimeException("Failed to add gallery image", e);
+        }
     }
 
     public List<String> getAllGalleryImageUrls() {

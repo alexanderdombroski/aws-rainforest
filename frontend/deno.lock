@@ -1,14 +1,18 @@
 {
   "version": "5",
   "specifiers": {
-    "npm:@deno/vite-plugin@1": "1.0.5_vite@5.4.19",
+    "npm:@deno/vite-plugin@1": "1.0.5_vite@5.4.19_@types+node@24.2.0",
+    "npm:@emotion/react@^11.14.0": "11.14.0_react@18.3.1",
+    "npm:@emotion/styled@^11.14.1": "11.14.1_@emotion+react@11.14.0__react@18.3.1_react@18.3.1",
+    "npm:@mui/material@^7.3.1": "7.3.1_@emotion+react@11.14.0__react@18.3.1_@emotion+styled@11.14.1__@emotion+react@11.14.0___react@18.3.1__react@18.3.1_@types+react@18.3.23_react@18.3.1_react-dom@18.3.1__react@18.3.1",
+    "npm:@types/node@*": "24.2.0",
     "npm:@types/react-dom@^18.3.1": "18.3.7_@types+react@18.3.23",
     "npm:@types/react@^18.3.11": "18.3.23",
-    "npm:@vitejs/plugin-react@^4.3.3": "4.7.0_vite@5.4.19_@babel+core@7.28.0",
+    "npm:@vitejs/plugin-react@^4.3.3": "4.7.0_vite@5.4.19_@babel+core@7.28.0_@types+node@24.2.0",
     "npm:react-dom@^18.3.1": "18.3.1_react@18.3.1",
     "npm:react@^18.3.1": "18.3.1",
-    "npm:vite@*": "5.4.19",
-    "npm:vite@^5.4.9": "5.4.19"
+    "npm:vite@*": "5.4.19_@types+node@24.2.0",
+    "npm:vite@^5.4.9": "5.4.19_@types+node@24.2.0"
   },
   "npm": {
     "@ampproject/remapping@2.3.0": {
@@ -42,7 +46,7 @@
         "@babel/template",
         "@babel/traverse",
         "@babel/types",
-        "convert-source-map",
+        "convert-source-map@2.0.0",
         "debug",
         "gensync",
         "json5",
@@ -128,6 +132,9 @@
         "@babel/helper-plugin-utils"
       ]
     },
+    "@babel/runtime@7.28.3": {
+      "integrity": "sha512-9uIQ10o0WGdpP6GDhXcdOJPJuDgFtIDtN/9+ArJQ2NAfAmiuhTQdzkaTGR33v43GYS2UrSA0eX2pPPHoFVvpxA=="
+    },
     "@babel/template@7.27.2": {
       "integrity": "sha512-LPDZ85aEJyYSd18/DkjNh4/y1ntkE5KwUHWTiqgRxruuZL2F1yuHligVHLvcHY2vMHXttKFpJn6LwfI7cw7ODw==",
       "dependencies": [
@@ -158,8 +165,107 @@
     "@deno/vite-plugin@1.0.5_vite@5.4.19": {
       "integrity": "sha512-tLja5n4dyMhcze1NzvSs2iiriBymfBlDCZIrjMTxb9O2ru0gvmV6mn5oBD2teNw5Sd92cj3YJzKwsAs8tMJXlg==",
       "dependencies": [
-        "vite"
+        "vite@5.4.19"
       ]
+    },
+    "@deno/vite-plugin@1.0.5_vite@5.4.19_@types+node@24.2.0": {
+      "integrity": "sha512-tLja5n4dyMhcze1NzvSs2iiriBymfBlDCZIrjMTxb9O2ru0gvmV6mn5oBD2teNw5Sd92cj3YJzKwsAs8tMJXlg==",
+      "dependencies": [
+        "vite@5.4.19_@types+node@24.2.0"
+      ]
+    },
+    "@emotion/babel-plugin@11.13.5": {
+      "integrity": "sha512-pxHCpT2ex+0q+HH91/zsdHkw/lXd468DIN2zvfvLtPKLLMo6gQj7oLObq8PhkrxOZb/gGCq03S3Z7PDhS8pduQ==",
+      "dependencies": [
+        "@babel/helper-module-imports",
+        "@babel/runtime",
+        "@emotion/hash",
+        "@emotion/memoize",
+        "@emotion/serialize",
+        "babel-plugin-macros",
+        "convert-source-map@1.9.0",
+        "escape-string-regexp",
+        "find-root",
+        "source-map",
+        "stylis"
+      ]
+    },
+    "@emotion/cache@11.14.0": {
+      "integrity": "sha512-L/B1lc/TViYk4DcpGxtAVbx0ZyiKM5ktoIyafGkH6zg/tj+mA+NE//aPYKG0k8kCHSHVJrpLpcAlOBEXQ3SavA==",
+      "dependencies": [
+        "@emotion/memoize",
+        "@emotion/sheet",
+        "@emotion/utils",
+        "@emotion/weak-memoize",
+        "stylis"
+      ]
+    },
+    "@emotion/hash@0.9.2": {
+      "integrity": "sha512-MyqliTZGuOm3+5ZRSaaBGP3USLw6+EGykkwZns2EPC5g8jJ4z9OrdZY9apkl3+UP9+sdz76YYkwCKP5gh8iY3g=="
+    },
+    "@emotion/is-prop-valid@1.3.1": {
+      "integrity": "sha512-/ACwoqx7XQi9knQs/G0qKvv5teDMhD7bXYns9N/wM8ah8iNb8jZ2uNO0YOgiq2o2poIvVtJS2YALasQuMSQ7Kw==",
+      "dependencies": [
+        "@emotion/memoize"
+      ]
+    },
+    "@emotion/memoize@0.9.0": {
+      "integrity": "sha512-30FAj7/EoJ5mwVPOWhAyCX+FPfMDrVecJAM+Iw9NRoSl4BBAQeqj4cApHHUXOVvIPgLVDsCFoz/hGD+5QQD1GQ=="
+    },
+    "@emotion/react@11.14.0_react@18.3.1": {
+      "integrity": "sha512-O000MLDBDdk/EohJPFUqvnp4qnHeYkVP5B0xEG0D/L7cOKP9kefu2DXn8dj74cQfsEzUqh+sr1RzFqiL1o+PpA==",
+      "dependencies": [
+        "@babel/runtime",
+        "@emotion/babel-plugin",
+        "@emotion/cache",
+        "@emotion/serialize",
+        "@emotion/use-insertion-effect-with-fallbacks",
+        "@emotion/utils",
+        "@emotion/weak-memoize",
+        "hoist-non-react-statics",
+        "react"
+      ]
+    },
+    "@emotion/serialize@1.3.3": {
+      "integrity": "sha512-EISGqt7sSNWHGI76hC7x1CksiXPahbxEOrC5RjmFRJTqLyEK9/9hZvBbiYn70dw4wuwMKiEMCUlR6ZXTSWQqxA==",
+      "dependencies": [
+        "@emotion/hash",
+        "@emotion/memoize",
+        "@emotion/unitless",
+        "@emotion/utils",
+        "csstype"
+      ]
+    },
+    "@emotion/sheet@1.4.0": {
+      "integrity": "sha512-fTBW9/8r2w3dXWYM4HCB1Rdp8NLibOw2+XELH5m5+AkWiL/KqYX6dc0kKYlaYyKjrQ6ds33MCdMPEwgs2z1rqg=="
+    },
+    "@emotion/styled@11.14.1_@emotion+react@11.14.0__react@18.3.1_react@18.3.1": {
+      "integrity": "sha512-qEEJt42DuToa3gurlH4Qqc1kVpNq8wO8cJtDzU46TjlzWjDlsVyevtYCRijVq3SrHsROS+gVQ8Fnea108GnKzw==",
+      "dependencies": [
+        "@babel/runtime",
+        "@emotion/babel-plugin",
+        "@emotion/is-prop-valid",
+        "@emotion/react",
+        "@emotion/serialize",
+        "@emotion/use-insertion-effect-with-fallbacks",
+        "@emotion/utils",
+        "react"
+      ]
+    },
+    "@emotion/unitless@0.10.0": {
+      "integrity": "sha512-dFoMUuQA20zvtVTuxZww6OHoJYgrzfKM1t52mVySDJnMSEa08ruEvdYQbhvyu6soU+NeLVd3yKfTfT0NeV6qGg=="
+    },
+    "@emotion/use-insertion-effect-with-fallbacks@1.2.0_react@18.3.1": {
+      "integrity": "sha512-yJMtVdH59sxi/aVJBpk9FQq+OR8ll5GT8oWd57UpeaKEVGab41JWaCFA7FRLoMLloOZF/c/wsPoe+bfGmRKgDg==",
+      "dependencies": [
+        "react"
+      ]
+    },
+    "@emotion/utils@1.4.2": {
+      "integrity": "sha512-3vLclRofFziIa3J2wDh9jjbkUz9qk5Vi3IZ/FSTKViB0k+ef0fPV7dYrUIugbgupYDx7v9ud/SjrtEP8Y4xLoA=="
+    },
+    "@emotion/weak-memoize@0.4.0": {
+      "integrity": "sha512-snKqtPW01tN0ui7yu9rGv69aJXr/a/Ywvl11sUjNtEcRc+ng/mQriFL0wLXMef74iHa/EkftbDzU9F8iFbH+zg=="
     },
     "@esbuild/aix-ppc64@0.21.5": {
       "integrity": "sha512-1SDgH6ZSPTlggy1yI6+Dbkiz8xzpHJEVAlF/AM1tHPLsf5STom9rwtjE4hKAF20FfXXNTFqEYXyJNWh1GiZedQ==",
@@ -296,6 +402,118 @@
         "@jridgewell/sourcemap-codec"
       ]
     },
+    "@mui/core-downloads-tracker@7.3.1": {
+      "integrity": "sha512-+mIK1Z0BhOaQ0vCgOkT1mSrIpEHLo338h4/duuL4TBLXPvUMit732mnwJY3W40Avy30HdeSfwUAAGRkKmwRaEQ=="
+    },
+    "@mui/material@7.3.1_@emotion+react@11.14.0__react@18.3.1_@emotion+styled@11.14.1__@emotion+react@11.14.0___react@18.3.1__react@18.3.1_@types+react@18.3.23_react@18.3.1_react-dom@18.3.1__react@18.3.1": {
+      "integrity": "sha512-Xf6Shbo03YmcBedZMwSpEFOwpYDtU7tC+rhAHTrA9FHk0FpsDqiQ9jUa1j/9s3HLs7KWb5mDcGnlwdh9Q9KAag==",
+      "dependencies": [
+        "@babel/runtime",
+        "@emotion/react",
+        "@emotion/styled",
+        "@mui/core-downloads-tracker",
+        "@mui/system",
+        "@mui/types",
+        "@mui/utils",
+        "@popperjs/core",
+        "@types/react",
+        "@types/react-transition-group",
+        "clsx",
+        "csstype",
+        "prop-types",
+        "react",
+        "react-dom",
+        "react-is@19.1.1",
+        "react-transition-group"
+      ],
+      "optionalPeers": [
+        "@emotion/react",
+        "@emotion/styled",
+        "@types/react"
+      ]
+    },
+    "@mui/private-theming@7.3.1_@types+react@18.3.23_react@18.3.1": {
+      "integrity": "sha512-WU3YLkKXii/x8ZEKnrLKsPwplCVE11yZxUvlaaZSIzCcI3x2OdFC8eMlNy74hVeUsYQvzzX1Es/k4ARPlFvpPQ==",
+      "dependencies": [
+        "@babel/runtime",
+        "@mui/utils",
+        "@types/react",
+        "prop-types",
+        "react"
+      ],
+      "optionalPeers": [
+        "@types/react"
+      ]
+    },
+    "@mui/styled-engine@7.3.1_@emotion+react@11.14.0__react@18.3.1_@emotion+styled@11.14.1__@emotion+react@11.14.0___react@18.3.1__react@18.3.1_react@18.3.1": {
+      "integrity": "sha512-Nqo6OHjvJpXJ1+9TekTE//+8RybgPQUKwns2Lh0sq+8rJOUSUKS3KALv4InSOdHhIM9Mdi8/L7LTF1/Ky6D6TQ==",
+      "dependencies": [
+        "@babel/runtime",
+        "@emotion/cache",
+        "@emotion/react",
+        "@emotion/serialize",
+        "@emotion/sheet",
+        "@emotion/styled",
+        "csstype",
+        "prop-types",
+        "react"
+      ],
+      "optionalPeers": [
+        "@emotion/react",
+        "@emotion/styled"
+      ]
+    },
+    "@mui/system@7.3.1_@emotion+react@11.14.0__react@18.3.1_@emotion+styled@11.14.1__@emotion+react@11.14.0___react@18.3.1__react@18.3.1_@types+react@18.3.23_react@18.3.1": {
+      "integrity": "sha512-mIidecvcNVpNJMdPDmCeoSL5zshKBbYPcphjuh6ZMjhybhqhZ4mX6k9zmIWh6XOXcqRQMg5KrcjnO0QstrNj3w==",
+      "dependencies": [
+        "@babel/runtime",
+        "@emotion/react",
+        "@emotion/styled",
+        "@mui/private-theming",
+        "@mui/styled-engine",
+        "@mui/types",
+        "@mui/utils",
+        "@types/react",
+        "clsx",
+        "csstype",
+        "prop-types",
+        "react"
+      ],
+      "optionalPeers": [
+        "@emotion/react",
+        "@emotion/styled",
+        "@types/react"
+      ]
+    },
+    "@mui/types@7.4.5_@types+react@18.3.23": {
+      "integrity": "sha512-ZPwlAOE3e8C0piCKbaabwrqZbW4QvWz0uapVPWya7fYj6PeDkl5sSJmomT7wjOcZGPB48G/a6Ubidqreptxz4g==",
+      "dependencies": [
+        "@babel/runtime",
+        "@types/react"
+      ],
+      "optionalPeers": [
+        "@types/react"
+      ]
+    },
+    "@mui/utils@7.3.1_@types+react@18.3.23_react@18.3.1": {
+      "integrity": "sha512-/31y4wZqVWa0jzMnzo6JPjxwP6xXy4P3+iLbosFg/mJQowL1KIou0LC+lquWW60FKVbKz5ZUWBg2H3jausa0pw==",
+      "dependencies": [
+        "@babel/runtime",
+        "@mui/types",
+        "@types/prop-types",
+        "@types/react",
+        "clsx",
+        "prop-types",
+        "react",
+        "react-is@19.1.1"
+      ],
+      "optionalPeers": [
+        "@types/react"
+      ]
+    },
+    "@popperjs/core@2.11.8": {
+      "integrity": "sha512-P1st0aksCrn9sGZhp8GMYwBnQsbvAWsZAX44oXNNvLHGqAOcoVxmjZiohstwQ7SqKnbR47akdNi+uleWD8+g6A=="
+    },
     "@rolldown/pluginutils@1.0.0-beta.27": {
       "integrity": "sha512-+d0F4MKMCbeVUJwG96uQ4SgAznZNSq93I3V+9NHA4OpvqG8mRCpGdKmK8l/dl02h2CCDHwW2FqilnTyDcAnqjA=="
     },
@@ -431,11 +649,26 @@
     "@types/estree@1.0.8": {
       "integrity": "sha512-dWHzHa2WqEXI/O1E9OjrocMTKJl2mSrEolh1Iomrv6U+JuNwaHXsXx9bLu5gG7BUWFIN0skIQJQ/L1rIex4X6w=="
     },
+    "@types/node@24.2.0": {
+      "integrity": "sha512-3xyG3pMCq3oYCNg7/ZP+E1ooTaGB4cG8JWRsqqOYQdbWNY4zbaV0Ennrd7stjiJEFZCaybcIgpTjJWHRfBSIDw==",
+      "dependencies": [
+        "undici-types"
+      ]
+    },
+    "@types/parse-json@4.0.2": {
+      "integrity": "sha512-dISoDXWWQwUquiKsyZ4Ng+HX2KsPL7LyHKHQwgGFEA3IaKac4Obd+h2a/a6waisAoepJlBcx9paWqjA8/HVjCw=="
+    },
     "@types/prop-types@15.7.15": {
       "integrity": "sha512-F6bEyamV9jKGAFBEmlQnesRPGOQqS2+Uwi0Em15xenOxHaf2hv6L8YCVn3rPdPJOiJfPiCnLIRyvwVaqMY3MIw=="
     },
     "@types/react-dom@18.3.7_@types+react@18.3.23": {
       "integrity": "sha512-MEe3UeoENYVFXzoXEWsvcpg6ZvlrFNlOQ7EOsvhI3CfAXwzPfO8Qwuxd40nepsYKqyyVQnTdEfv68q91yLcKrQ==",
+      "dependencies": [
+        "@types/react"
+      ]
+    },
+    "@types/react-transition-group@4.4.12_@types+react@18.3.23": {
+      "integrity": "sha512-8TV6R3h2j7a91c+1DXdJi3Syo69zzIZbz7Lg5tORM5LEJG7X/E6a1V3drRyBRZq7/utz7A+c4OgYLiLcYGHG6w==",
       "dependencies": [
         "@types/react"
       ]
@@ -456,7 +689,27 @@
         "@rolldown/pluginutils",
         "@types/babel__core",
         "react-refresh",
-        "vite"
+        "vite@5.4.19"
+      ]
+    },
+    "@vitejs/plugin-react@4.7.0_vite@5.4.19_@babel+core@7.28.0_@types+node@24.2.0": {
+      "integrity": "sha512-gUu9hwfWvvEDBBmgtAowQCojwZmJ5mcLn3aufeCsitijs3+f2NsrPtlAWIR6OPiqljl96GVCUbLe0HyqIpVaoA==",
+      "dependencies": [
+        "@babel/core",
+        "@babel/plugin-transform-react-jsx-self",
+        "@babel/plugin-transform-react-jsx-source",
+        "@rolldown/pluginutils",
+        "@types/babel__core",
+        "react-refresh",
+        "vite@5.4.19_@types+node@24.2.0"
+      ]
+    },
+    "babel-plugin-macros@3.1.0": {
+      "integrity": "sha512-Cg7TFGpIr01vOQNODXOOaGz2NpCU5gl8x1qJFbb6hbZxR7XrcE2vtbAsTAbJ7/xwJtUuJEw8K8Zr/AE0LHlesg==",
+      "dependencies": [
+        "@babel/runtime",
+        "cosmiconfig",
+        "resolve"
       ]
     },
     "browserslist@4.25.1": {
@@ -469,11 +722,30 @@
       ],
       "bin": true
     },
+    "callsites@3.1.0": {
+      "integrity": "sha512-P8BjAsXvZS+VIDUI11hHCQEv74YT67YUi5JJFNWIqL235sBmjX4+qx9Muvls5ivyNENctx46xQLQ3aTuE7ssaQ=="
+    },
     "caniuse-lite@1.0.30001731": {
       "integrity": "sha512-lDdp2/wrOmTRWuoB5DpfNkC0rJDU8DqRa6nYL6HK6sytw70QMopt/NIc/9SM7ylItlBWfACXk0tEn37UWM/+mg=="
     },
+    "clsx@2.1.1": {
+      "integrity": "sha512-eYm0QWBtUrBWZWG0d386OGAw16Z995PiOVo2B7bjWSbHedGl5e0ZWaq65kOGgUSNesEIDkB9ISbTg/JK9dhCZA=="
+    },
+    "convert-source-map@1.9.0": {
+      "integrity": "sha512-ASFBup0Mz1uyiIjANan1jzLQami9z1PoYSZCiiYW2FczPbenXc45FZdBZLzOT+r6+iciuEModtmCti+hjaAk0A=="
+    },
     "convert-source-map@2.0.0": {
       "integrity": "sha512-Kvp459HrV2FEJ1CAsi1Ku+MY3kasH19TFykTz2xWmMeq6bk2NU3XXvfJ+Q61m0xktWwt+1HSYf3JZsTms3aRJg=="
+    },
+    "cosmiconfig@7.1.0": {
+      "integrity": "sha512-AdmX6xUzdNASswsFtmwSt7Vj8po9IuqXm0UXz7QKPuEUmPB4XyjGfaAr2PSuELMwkRMVH1EpIkX5bTZGRB3eCA==",
+      "dependencies": [
+        "@types/parse-json",
+        "import-fresh",
+        "parse-json",
+        "path-type",
+        "yaml"
+      ]
     },
     "csstype@3.1.3": {
       "integrity": "sha512-M1uQkMl8rQK/szD0LNhtqxIPLpimGm8sOBwU7lLnCpSbTyY3yeU1Vc7l4KT5zT4s/yOxHH5O7tIuuLOCnLADRw=="
@@ -484,8 +756,21 @@
         "ms"
       ]
     },
+    "dom-helpers@5.2.1": {
+      "integrity": "sha512-nRCa7CK3VTrM2NmGkIy4cbK7IZlgBE/PYMn55rrXefr5xXDP0LdtfPnblFDoVdcAfslJ7or6iqAUnx0CCGIWQA==",
+      "dependencies": [
+        "@babel/runtime",
+        "csstype"
+      ]
+    },
     "electron-to-chromium@1.5.195": {
       "integrity": "sha512-URclP0iIaDUzqcAyV1v2PgduJ9N0IdXmWsnPzPfelvBmjmZzEy6xJcjb1cXj+TbYqXgtLrjHEoaSIdTYhw4ezg=="
+    },
+    "error-ex@1.3.2": {
+      "integrity": "sha512-7dFHNmqeFSEt2ZBsCriorKnn3Z2pj+fd9kmI6QoWw4//DL+icEBfc0U7qJCisqrTsKTjw4fNFy2pW9OqStD84g==",
+      "dependencies": [
+        "is-arrayish"
+      ]
     },
     "esbuild@0.21.5": {
       "integrity": "sha512-mg3OPMV4hXywwpoDxu3Qda5xCKQi+vCTZq8S9J/EpkhB2HzKXq4SNFZE3+NK93JYxc8VMSep+lOUSC/RVKaBqw==",
@@ -520,13 +805,50 @@
     "escalade@3.2.0": {
       "integrity": "sha512-WUj2qlxaQtO4g6Pq5c29GTcWGDyd8itL8zTlipgECz3JesAiiOKotd8JU6otB3PACgG6xkJUyVhboMS+bje/jA=="
     },
+    "escape-string-regexp@4.0.0": {
+      "integrity": "sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA=="
+    },
+    "find-root@1.1.0": {
+      "integrity": "sha512-NKfW6bec6GfKc0SGx1e07QZY9PE99u0Bft/0rzSD5k3sO/vwkVUpDUKVm5Gpp5Ue3YfShPFTX2070tDs5kB9Ng=="
+    },
     "fsevents@2.3.3": {
       "integrity": "sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==",
       "os": ["darwin"],
       "scripts": true
     },
+    "function-bind@1.1.2": {
+      "integrity": "sha512-7XHNxH7qX9xG5mIwxkhumTox/MIRNcOgDrxWsMt2pAr23WHp6MrRlN7FBSFpCpr+oVO0F744iUgR82nJMfG2SA=="
+    },
     "gensync@1.0.0-beta.2": {
       "integrity": "sha512-3hN7NaskYvMDLQY55gnW3NQ+mesEAepTqlg+VEbj7zzqEMBVNhzcGYYeqFo/TlYz6eQiFcp1HcsCZO+nGgS8zg=="
+    },
+    "hasown@2.0.2": {
+      "integrity": "sha512-0hJU9SCPvmMzIBdZFqNPXWa6dqh7WdH0cII9y+CyS8rG3nL48Bclra9HmKhVVUHyPWNH5Y7xDwAB7bfgSjkUMQ==",
+      "dependencies": [
+        "function-bind"
+      ]
+    },
+    "hoist-non-react-statics@3.3.2": {
+      "integrity": "sha512-/gGivxi8JPKWNm/W0jSmzcMPpfpPLc3dY/6GxhX2hQ9iGj3aDfklV4ET7NjKpSinLpJ5vafa9iiGIEZg10SfBw==",
+      "dependencies": [
+        "react-is@16.13.1"
+      ]
+    },
+    "import-fresh@3.3.1": {
+      "integrity": "sha512-TR3KfrTZTYLPB6jUjfx6MF9WcWrHL9su5TObK4ZkYgBdWKPOFoSoQIdEuTuR82pmtxH2spWG9h6etwfr1pLBqQ==",
+      "dependencies": [
+        "parent-module",
+        "resolve-from"
+      ]
+    },
+    "is-arrayish@0.2.1": {
+      "integrity": "sha512-zz06S8t0ozoDXMG+ube26zeCTNXcKIPJZJi8hBrF4idCLms4CG9QtK7qBl1boi5ODzFpjswb5JPmHCbMpjaYzg=="
+    },
+    "is-core-module@2.16.1": {
+      "integrity": "sha512-UfoeMA6fIJ8wTYFEUjelnaGI67v6+N7qXJEvQuIGa99l4xsCruSYOVSQ0uPANn4dAzm8lkYPaKLrrijLq7x23w==",
+      "dependencies": [
+        "hasown"
+      ]
     },
     "js-tokens@4.0.0": {
       "integrity": "sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ=="
@@ -535,9 +857,15 @@
       "integrity": "sha512-/sM3dO2FOzXjKQhJuo0Q173wf2KOo8t4I8vHy6lF9poUp7bKT0/NHE8fPX23PwfhnykfqnC2xRxOnVw5XuGIaA==",
       "bin": true
     },
+    "json-parse-even-better-errors@2.3.1": {
+      "integrity": "sha512-xyFwyhro/JEof6Ghe2iz2NcXoj2sloNsWr/XsERDK/oiPCfaNhl5ONfp+jQdAZRQQ0IJWNzH9zIZF7li91kh2w=="
+    },
     "json5@2.2.3": {
       "integrity": "sha512-XmOWe7eyHYH14cLdVPoyg+GOH3rYX++KpzrylJwSW98t3Nk+U8XOl8FWKOgwtzdb8lXGf6zYwDUzeHMWfxasyg==",
       "bin": true
+    },
+    "lines-and-columns@1.2.4": {
+      "integrity": "sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg=="
     },
     "loose-envify@1.4.0": {
       "integrity": "sha512-lyuxPGr/Wfhrlem2CL/UcnUc1zcqKAImBDzukY7Y5F/yQiNdko6+fRLevlw1HgMySw7f611UIY408EtxRSoK3Q==",
@@ -562,6 +890,30 @@
     "node-releases@2.0.19": {
       "integrity": "sha512-xxOWJsBKtzAq7DY0J+DTzuz58K8e7sJbdgwkbMWQe8UYB6ekmsQ45q0M/tJDsGaZmbC+l7n57UV8Hl5tHxO9uw=="
     },
+    "object-assign@4.1.1": {
+      "integrity": "sha512-rJgTQnkUnH1sFw8yT6VSU3zD3sWmu6sZhIseY8VX+GRu3P6F7Fu+JNDoXfklElbLJSnc3FUQHVe4cU5hj+BcUg=="
+    },
+    "parent-module@1.0.1": {
+      "integrity": "sha512-GQ2EWRpQV8/o+Aw8YqtfZZPfNRWZYkbidE9k5rpl/hC3vtHHBfGm2Ifi6qWV+coDGkrUKZAxE3Lot5kcsRlh+g==",
+      "dependencies": [
+        "callsites"
+      ]
+    },
+    "parse-json@5.2.0": {
+      "integrity": "sha512-ayCKvm/phCGxOkYRSCM82iDwct8/EonSEgCSxWxD7ve6jHggsFl4fZVQBPRNgQoKiuV/odhFrGzQXZwbifC8Rg==",
+      "dependencies": [
+        "@babel/code-frame",
+        "error-ex",
+        "json-parse-even-better-errors",
+        "lines-and-columns"
+      ]
+    },
+    "path-parse@1.0.7": {
+      "integrity": "sha512-LDJzPVEEEPR+y48z93A0Ed0yXb8pAByGWo/k5YYdYgpY2/2EsOsksJrq7lOHxryrVOn1ejG6oAp8ahvOIQD8sw=="
+    },
+    "path-type@4.0.0": {
+      "integrity": "sha512-gDKb8aZMDeD/tZWs9P6+q0J9Mwkdl6xMV8TjnGP3qJVJ06bdMgkbBlLU8IdfOsIsFz2BW1rNVT3XuNEl8zPAvw=="
+    },
     "picocolors@1.1.1": {
       "integrity": "sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA=="
     },
@@ -573,6 +925,14 @@
         "source-map-js"
       ]
     },
+    "prop-types@15.8.1": {
+      "integrity": "sha512-oj87CgZICdulUohogVAR7AjlC0327U4el4L6eAvOqCeudMDVU0NThNaV+b9Df4dXgSP1gXMTnPdhfe/2qDH5cg==",
+      "dependencies": [
+        "loose-envify",
+        "object-assign",
+        "react-is@16.13.1"
+      ]
+    },
     "react-dom@18.3.1_react@18.3.1": {
       "integrity": "sha512-5m4nQKp+rZRb09LNH59GM4BxTh9251/ylbKIbpe7TpGxfJ+9kv6BLkLBXIjjspbgbnIBNqlI23tRnTWT0snUIw==",
       "dependencies": [
@@ -581,14 +941,43 @@
         "scheduler"
       ]
     },
+    "react-is@16.13.1": {
+      "integrity": "sha512-24e6ynE2H+OKt4kqsOvNd8kBpV65zoxbA4BVsEOB3ARVWQki/DHzaUoC5KuON/BiccDaCCTZBuOcfZs70kR8bQ=="
+    },
+    "react-is@19.1.1": {
+      "integrity": "sha512-tr41fA15Vn8p4X9ntI+yCyeGSf1TlYaY5vlTZfQmeLBrFo3psOPX6HhTDnFNL9uj3EhP0KAQ80cugCl4b4BERA=="
+    },
     "react-refresh@0.17.0": {
       "integrity": "sha512-z6F7K9bV85EfseRCp2bzrpyQ0Gkw1uLoCel9XBVWPg/TjRj94SkJzUTGfOa4bs7iJvBWtQG0Wq7wnI0syw3EBQ=="
+    },
+    "react-transition-group@4.4.5_react@18.3.1_react-dom@18.3.1__react@18.3.1": {
+      "integrity": "sha512-pZcd1MCJoiKiBR2NRxeCRg13uCXbydPnmB4EOeRrY7480qNWO8IIgQG6zlDkm6uRMsURXPuKq0GWtiM59a5Q6g==",
+      "dependencies": [
+        "@babel/runtime",
+        "dom-helpers",
+        "loose-envify",
+        "prop-types",
+        "react",
+        "react-dom"
+      ]
     },
     "react@18.3.1": {
       "integrity": "sha512-wS+hAgJShR0KhEvPJArfuPVN1+Hz1t0Y6n5jLrGQbkb4urgPE/0Rve+1kMB1v/oWgHgm4WIcV+i7F2pTVj+2iQ==",
       "dependencies": [
         "loose-envify"
       ]
+    },
+    "resolve-from@4.0.0": {
+      "integrity": "sha512-pb/MYmXstAkysRFx8piNI1tGFNQIFA3vkE3Gq4EuA1dF6gHp/+vgZqsCGJapvy8N3Q+4o7FwvquPJcnZ7RYy4g=="
+    },
+    "resolve@1.22.10": {
+      "integrity": "sha512-NPRy+/ncIMeDlTAsuqwKIiferiawhefFJtkNSW0qZJEqMEb+qBt/77B/jGeeek+F0uOeN05CDa6HXbbIgtVX4w==",
+      "dependencies": [
+        "is-core-module",
+        "path-parse",
+        "supports-preserve-symlinks-flag"
+      ],
+      "bin": true
     },
     "rollup@4.46.2": {
       "integrity": "sha512-WMmLFI+Boh6xbop+OAGo9cQ3OgX9MIg7xOQjn+pTCwOkk+FNDAeAemXkJ3HzDJrVXleLOFVa1ipuc1AmEx1Dwg==",
@@ -633,6 +1022,18 @@
     "source-map-js@1.2.1": {
       "integrity": "sha512-UXWMKhLOwVKb728IUtQPXxfYU+usdybtUrK/8uGE8CQMvrhOpwvzDBwj0QhSL7MQc7vIsISBG8VQ8+IDQxpfQA=="
     },
+    "source-map@0.5.7": {
+      "integrity": "sha512-LbrmJOMUSdEVxIKvdcJzQC+nQhe8FUZQTXQy6+I75skNgn3OoQ0DZA8YnFa7gp8tqtL3KPf1kmo0R5DoApeSGQ=="
+    },
+    "stylis@4.2.0": {
+      "integrity": "sha512-Orov6g6BB1sDfYgzWfTHDOxamtX1bE/zo104Dh9e6fqJ3PooipYyfJ0pUmrZO2wAvO8YbEyeFrkV91XTsGMSrw=="
+    },
+    "supports-preserve-symlinks-flag@1.0.0": {
+      "integrity": "sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w=="
+    },
+    "undici-types@7.10.0": {
+      "integrity": "sha512-t5Fy/nfn+14LuOc2KNYg75vZqClpAiqscVvMygNnlsHBFpSXdJaYtXMcdNLpl/Qvc3P2cB3s6lOV51nqsFq4ag=="
+    },
     "update-browserslist-db@1.1.3_browserslist@4.25.1": {
       "integrity": "sha512-UxhIZQ+QInVdunkDAaiazvvT/+fXL5Osr0JZlJulepYu6Jd7qJtDZjlur0emRlT71EN3ScPoE7gvsuIKKNavKw==",
       "dependencies": [
@@ -654,13 +1055,303 @@
       ],
       "bin": true
     },
+    "vite@5.4.19_@types+node@24.2.0": {
+      "integrity": "sha512-qO3aKv3HoQC8QKiNSTuUM1l9o/XX3+c+VTgLHbJWHZGeTPVAg2XwazI9UWzoxjIJCGCV2zU60uqMzjeLZuULqA==",
+      "dependencies": [
+        "@types/node",
+        "esbuild",
+        "postcss",
+        "rollup"
+      ],
+      "optionalDependencies": [
+        "fsevents"
+      ],
+      "optionalPeers": [
+        "@types/node"
+      ],
+      "bin": true
+    },
     "yallist@3.1.1": {
       "integrity": "sha512-a4UGQaWPH59mOXUYnAG2ewncQS4i4F43Tv3JoAM+s2VDAmS9NsK8GpDMLrCHPksFT7h3K6TOoUNn2pb7RoXx4g=="
+    },
+    "yaml@1.10.2": {
+      "integrity": "sha512-r3vXyErRCYJ7wg28yvBY5VSoAF8ZvlcW9/BwUzEtUsjvX/DKs24dIkuwjtuprwJJHsbyUbLApepYTR1BN4uHrg=="
     }
+  },
+  "redirects": {
+    "https://esm.sh/@emotion/cache@^11.14.0?target=denonext": "https://esm.sh/@emotion/cache@11.14.0?target=denonext",
+    "https://esm.sh/@emotion/hash@^0.9.2?target=denonext": "https://esm.sh/@emotion/hash@0.9.2?target=denonext",
+    "https://esm.sh/@emotion/is-prop-valid@^1.3.0?target=denonext": "https://esm.sh/@emotion/is-prop-valid@1.3.1?target=denonext",
+    "https://esm.sh/@emotion/memoize@^0.9.0?target=denonext": "https://esm.sh/@emotion/memoize@0.9.0?target=denonext",
+    "https://esm.sh/@emotion/react@^11.0.0-rc.0?target=denonext": "https://esm.sh/@emotion/react@11.14.0?target=denonext",
+    "https://esm.sh/@emotion/react@^11.4.1?target=denonext": "https://esm.sh/@emotion/react@11.14.0?target=denonext",
+    "https://esm.sh/@emotion/serialize@^1.3.3?target=denonext": "https://esm.sh/@emotion/serialize@1.3.3?target=denonext",
+    "https://esm.sh/@emotion/sheet@^1.4.0?target=denonext": "https://esm.sh/@emotion/sheet@1.4.0?target=denonext",
+    "https://esm.sh/@emotion/styled@^11.3.0?target=denonext": "https://esm.sh/@emotion/styled@11.14.1?target=denonext",
+    "https://esm.sh/@emotion/unitless@^0.10.0?target=denonext": "https://esm.sh/@emotion/unitless@0.10.0?target=denonext",
+    "https://esm.sh/@emotion/use-insertion-effect-with-fallbacks@^1.2.0?target=denonext": "https://esm.sh/@emotion/use-insertion-effect-with-fallbacks@1.2.0?target=denonext",
+    "https://esm.sh/@emotion/utils@^1.4.2?target=denonext": "https://esm.sh/@emotion/utils@1.4.2?target=denonext",
+    "https://esm.sh/@emotion/weak-memoize@^0.4.0?target=denonext": "https://esm.sh/@emotion/weak-memoize@0.4.0?target=denonext",
+    "https://esm.sh/@mui/material/Button": "https://esm.sh/@mui/material@7.3.1/Button",
+    "https://esm.sh/@mui/material/Card": "https://esm.sh/@mui/material@7.3.1/Card",
+    "https://esm.sh/@mui/material/CardMedia": "https://esm.sh/@mui/material@7.3.1/CardMedia",
+    "https://esm.sh/@mui/material/Container": "https://esm.sh/@mui/material@7.3.1/Container",
+    "https://esm.sh/@mui/material/Typography": "https://esm.sh/@mui/material@7.3.1/Typography",
+    "https://esm.sh/@mui/material/styles": "https://esm.sh/@mui/material@7.3.1/styles",
+    "https://esm.sh/@mui/private-theming@^7.3.1?target=denonext": "https://esm.sh/@mui/private-theming@7.3.1?target=denonext",
+    "https://esm.sh/@mui/styled-engine@^7.3.1?target=denonext": "https://esm.sh/@mui/styled-engine@7.3.1?target=denonext",
+    "https://esm.sh/@mui/system@^7.3.1/DefaultPropsProvider?target=denonext": "https://esm.sh/@mui/system@7.3.1/DefaultPropsProvider?target=denonext",
+    "https://esm.sh/@mui/system@^7.3.1/InitColorSchemeScript?target=denonext": "https://esm.sh/@mui/system@7.3.1/InitColorSchemeScript?target=denonext",
+    "https://esm.sh/@mui/system@^7.3.1/colorManipulator?target=denonext": "https://esm.sh/@mui/system@7.3.1/colorManipulator?target=denonext",
+    "https://esm.sh/@mui/system@^7.3.1/createBreakpoints?target=denonext": "https://esm.sh/@mui/system@7.3.1/createBreakpoints?target=denonext",
+    "https://esm.sh/@mui/system@^7.3.1/createStyled?target=denonext": "https://esm.sh/@mui/system@7.3.1/createStyled?target=denonext",
+    "https://esm.sh/@mui/system@^7.3.1/createTheme?target=denonext": "https://esm.sh/@mui/system@7.3.1/createTheme?target=denonext",
+    "https://esm.sh/@mui/system@^7.3.1/cssVars?target=denonext": "https://esm.sh/@mui/system@7.3.1/cssVars?target=denonext",
+    "https://esm.sh/@mui/system@^7.3.1/spacing?target=denonext": "https://esm.sh/@mui/system@7.3.1/spacing?target=denonext",
+    "https://esm.sh/@mui/system@^7.3.1/styleFunctionSx?target=denonext": "https://esm.sh/@mui/system@7.3.1/styleFunctionSx?target=denonext",
+    "https://esm.sh/@mui/system@^7.3.1/useThemeProps?target=denonext": "https://esm.sh/@mui/system@7.3.1/useThemeProps?target=denonext",
+    "https://esm.sh/@mui/system@^7.3.1?target=denonext": "https://esm.sh/@mui/system@7.3.1?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/ClassNameGenerator?target=denonext": "https://esm.sh/@mui/utils@7.3.1/ClassNameGenerator?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/capitalize?target=denonext": "https://esm.sh/@mui/utils@7.3.1/capitalize?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/chainPropTypes?target=denonext": "https://esm.sh/@mui/utils@7.3.1/chainPropTypes?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/clamp?target=denonext": "https://esm.sh/@mui/utils@7.3.1/clamp?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/composeClasses?target=denonext": "https://esm.sh/@mui/utils@7.3.1/composeClasses?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/createChainedFunction?target=denonext": "https://esm.sh/@mui/utils@7.3.1/createChainedFunction?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/debounce?target=denonext": "https://esm.sh/@mui/utils@7.3.1/debounce?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/deepmerge?target=denonext": "https://esm.sh/@mui/utils@7.3.1/deepmerge?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/deprecatedPropType?target=denonext": "https://esm.sh/@mui/utils@7.3.1/deprecatedPropType?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/elementTypeAcceptingRef?target=denonext": "https://esm.sh/@mui/utils@7.3.1/elementTypeAcceptingRef?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/exactProp?target=denonext": "https://esm.sh/@mui/utils@7.3.1/exactProp?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/formatMuiErrorMessage?target=denonext": "https://esm.sh/@mui/utils@7.3.1/formatMuiErrorMessage?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/generateUtilityClass?target=denonext": "https://esm.sh/@mui/utils@7.3.1/generateUtilityClass?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/generateUtilityClasses?target=denonext": "https://esm.sh/@mui/utils@7.3.1/generateUtilityClasses?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/getDisplayName?target=denonext": "https://esm.sh/@mui/utils@7.3.1/getDisplayName?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/integerPropType?target=denonext": "https://esm.sh/@mui/utils@7.3.1/integerPropType?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/isFocusVisible?target=denonext": "https://esm.sh/@mui/utils@7.3.1/isFocusVisible?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/isMuiElement?target=denonext": "https://esm.sh/@mui/utils@7.3.1/isMuiElement?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/ownerDocument?target=denonext": "https://esm.sh/@mui/utils@7.3.1/ownerDocument?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/ownerWindow?target=denonext": "https://esm.sh/@mui/utils@7.3.1/ownerWindow?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/refType?target=denonext": "https://esm.sh/@mui/utils@7.3.1/refType?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/requirePropFactory?target=denonext": "https://esm.sh/@mui/utils@7.3.1/requirePropFactory?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/resolveProps?target=denonext": "https://esm.sh/@mui/utils@7.3.1/resolveProps?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/setRef?target=denonext": "https://esm.sh/@mui/utils@7.3.1/setRef?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/unsupportedProp?target=denonext": "https://esm.sh/@mui/utils@7.3.1/unsupportedProp?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/useControlled?target=denonext": "https://esm.sh/@mui/utils@7.3.1/useControlled?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/useEnhancedEffect?target=denonext": "https://esm.sh/@mui/utils@7.3.1/useEnhancedEffect?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/useEventCallback?target=denonext": "https://esm.sh/@mui/utils@7.3.1/useEventCallback?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/useForkRef?target=denonext": "https://esm.sh/@mui/utils@7.3.1/useForkRef?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/useId?target=denonext": "https://esm.sh/@mui/utils@7.3.1/useId?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/useLazyRef?target=denonext": "https://esm.sh/@mui/utils@7.3.1/useLazyRef?target=denonext",
+    "https://esm.sh/@mui/utils@^7.3.1/useTimeout?target=denonext": "https://esm.sh/@mui/utils@7.3.1/useTimeout?target=denonext",
+    "https://esm.sh/@types/hoist-non-react-statics@~3.3.6/index.d.ts": "https://esm.sh/@types/hoist-non-react-statics@3.3.7/index.d.ts",
+    "https://esm.sh/@types/prop-types@~15.7.14/index.d.ts": "https://esm.sh/@types/prop-types@15.7.15/index.d.ts",
+    "https://esm.sh/@types/react-dom@~19.1.6/index.d.ts": "https://esm.sh/@types/react-dom@19.1.7/index.d.ts",
+    "https://esm.sh/@types/react-is@~16.7.5/index.d.ts": "https://esm.sh/@types/react-is@16.7.5/index.d.ts",
+    "https://esm.sh/@types/react-is@~19.0.0/index.d.ts": "https://esm.sh/@types/react-is@19.0.0/index.d.ts",
+    "https://esm.sh/@types/react-transition-group@~4.4.12/index.d.ts": "https://esm.sh/@types/react-transition-group@4.4.12/index.d.ts",
+    "https://esm.sh/@types/react@~19.1.8/index.d.ts": "https://esm.sh/@types/react@19.1.10/index.d.ts",
+    "https://esm.sh/@types/react@~19.1.8/jsx-runtime.d.ts": "https://esm.sh/@types/react@19.1.10/jsx-runtime.d.ts",
+    "https://esm.sh/@types/react@~19.1.9/index.d.ts": "https://esm.sh/@types/react@19.1.10/index.d.ts",
+    "https://esm.sh/clsx@^2.1.1?target=denonext": "https://esm.sh/clsx@2.1.1?target=denonext",
+    "https://esm.sh/dom-helpers@^5.0.1/addClass?target=denonext": "https://esm.sh/dom-helpers@5.2.1/addClass?target=denonext",
+    "https://esm.sh/dom-helpers@^5.0.1/removeClass?target=denonext": "https://esm.sh/dom-helpers@5.2.1/removeClass?target=denonext",
+    "https://esm.sh/hoist-non-react-statics@^3.3.1?target=denonext": "https://esm.sh/hoist-non-react-statics@3.3.2?target=denonext",
+    "https://esm.sh/prop-types@^15.6.2?target=denonext": "https://esm.sh/prop-types@15.8.1?target=denonext",
+    "https://esm.sh/prop-types@^15.8.1?target=denonext": "https://esm.sh/prop-types@15.8.1?target=denonext",
+    "https://esm.sh/react": "https://esm.sh/react@19.1.1",
+    "https://esm.sh/react-dom@%3E=16.6.0?target=denonext": "https://esm.sh/react-dom@19.1.1?target=denonext",
+    "https://esm.sh/react-is@^16.7.0?target=denonext": "https://esm.sh/react-is@16.13.1?target=denonext",
+    "https://esm.sh/react-is@^19.1.1?target=denonext": "https://esm.sh/react-is@19.1.1?target=denonext",
+    "https://esm.sh/react-transition-group@^4.4.5?target=denonext": "https://esm.sh/react-transition-group@4.4.5?target=denonext",
+    "https://esm.sh/react@%3E=16.6.0?target=denonext": "https://esm.sh/react@19.1.1?target=denonext",
+    "https://esm.sh/react@%3E=16.8.0?target=denonext": "https://esm.sh/react@19.1.1?target=denonext",
+    "https://esm.sh/react@^19.1.1/jsx-runtime?target=denonext": "https://esm.sh/react@19.1.1/jsx-runtime?target=denonext",
+    "https://esm.sh/react@^19.1.1?target=denonext": "https://esm.sh/react@19.1.1?target=denonext"
+  },
+  "remote": {
+    "https://esm.sh/@emotion/cache@11.14.0/denonext/cache.mjs": "7c77451b3b7bbc29b63d1a9666c8c72a4eb4e2ed17fcd5a115fdee76976f8186",
+    "https://esm.sh/@emotion/cache@11.14.0?target=denonext": "71e1a93fdc793be7e75e90743fdf26eba88a7a4111f85f64923a634fd2b58dda",
+    "https://esm.sh/@emotion/hash@0.9.2/denonext/hash.mjs": "3f643ebebd95a7c253af7df20a14834c5b4dca3df3cfb9b24cda63dc1092ae0d",
+    "https://esm.sh/@emotion/hash@0.9.2?target=denonext": "a39d11cc25dde5599e0d04af1e8c169431fc6f01f1abc11c707b9db4751f84c5",
+    "https://esm.sh/@emotion/is-prop-valid@1.3.1/denonext/is-prop-valid.mjs": "285d8637d6de90c4fef80bc10eb948a81142b9efb11ff1f551aaa1137117160b",
+    "https://esm.sh/@emotion/is-prop-valid@1.3.1?target=denonext": "e3151ba435a5d32af4f7a46c7f449b8ed19b6b10a10c29122b3a3ec5eb6655f6",
+    "https://esm.sh/@emotion/memoize@0.9.0/denonext/memoize.mjs": "835b314ffa8962bdb09ecd8c1c650dcf89db3cbb541a3ae3d860a2ee8cd619bf",
+    "https://esm.sh/@emotion/memoize@0.9.0?target=denonext": "4c265ad20d1b7d8a55af3b71dd6bcd1f60a7a5e9945a4dfbfbd5a747fdd3f47d",
+    "https://esm.sh/@emotion/react@11.14.0/denonext/_isolated-hnrs.mjs": "77baa25654deb7e7b80064c5d39e7d14d499da638dc4f348f4947079961fad11",
+    "https://esm.sh/@emotion/react@11.14.0/denonext/react.mjs": "e1ebc6dddedd7c7e0ab41116c56ae3532526866b5deced7db2d0d6e6d33903ed",
+    "https://esm.sh/@emotion/react@11.14.0?target=denonext": "93b1f0eee0d1f73f4d0ca4ef4a790604e2a997de5a1100f99b122c16dcd52503",
+    "https://esm.sh/@emotion/serialize@1.3.3/denonext/serialize.mjs": "84fa360feed5ee50520780652c5ea5166f9389cb92fd6ecd7e39b84964f140af",
+    "https://esm.sh/@emotion/serialize@1.3.3?target=denonext": "daa8012d0f92205e36425a52d3b210bfeb18b739303b34862c78d0e4a9af5602",
+    "https://esm.sh/@emotion/sheet@1.4.0/denonext/sheet.mjs": "903af6b92a061150d1cc028dd34647bf32b48124f831819e4eb95e7a4f3d5c4f",
+    "https://esm.sh/@emotion/sheet@1.4.0?target=denonext": "e24a393750f9edfbf17bf1b59734a5001971e73cc91dda5af0cb3a335b375cee",
+    "https://esm.sh/@emotion/styled@11.14.1/denonext/base.mjs": "1da83faf2be2d347bc64a5b21b454fa6def665022a81a246bf8f20e5bf6cd7de",
+    "https://esm.sh/@emotion/styled@11.14.1/denonext/styled.mjs": "4efe5ca8b9979c1715fa756b250574d4c5744b8448566a5d9b23c0b071124aad",
+    "https://esm.sh/@emotion/styled@11.14.1?target=denonext": "7dface87f6af9f1c70808056cee9be652fa0b2aae4ee7a5bfda7e6de04b2d31f",
+    "https://esm.sh/@emotion/unitless@0.10.0/denonext/unitless.mjs": "faa48d4f70c80c6afb3b3f0ca688f2e506e33a280460cf35e2bfdb22c22f7447",
+    "https://esm.sh/@emotion/unitless@0.10.0?target=denonext": "57f36b89d4db6b1a6923283b65babafc84eadc5ccc412c223dceb042531643bb",
+    "https://esm.sh/@emotion/use-insertion-effect-with-fallbacks@1.2.0/denonext/use-insertion-effect-with-fallbacks.mjs": "9e1813de39fe5e7dd7ef72470fed358a49bdd17493ef819d50abc2006439b614",
+    "https://esm.sh/@emotion/use-insertion-effect-with-fallbacks@1.2.0?target=denonext": "86ab36c65c31e2e46c3f5682e7d7627635b68ea16723a0ae4e3dfee1981f9b84",
+    "https://esm.sh/@emotion/utils@1.4.2/denonext/utils.mjs": "0a55529b82be168c01245513775568e84fd5e84a949260255f9b7289699c8215",
+    "https://esm.sh/@emotion/utils@1.4.2?target=denonext": "b5a7c10796a3de6f6e579dacfb9dbfa1bee8081304aa07992e9381363ea65581",
+    "https://esm.sh/@emotion/weak-memoize@0.4.0/denonext/weak-memoize.mjs": "20456db4e676b26a08f2c44072d0dbb7f6b3a7da2ec27da435823134285b5175",
+    "https://esm.sh/@emotion/weak-memoize@0.4.0?target=denonext": "8a4c622fa75cba33db58bb85920439e60872f189446a0f2e2aea25e8de839ad0",
+    "https://esm.sh/@mui/material@7.3.1/Button": "a976fc1e2c651e441faf521d91265bdd722e1032b3374ab8eaa837775c8ba350",
+    "https://esm.sh/@mui/material@7.3.1/Card": "724d7768f0bad8cda17de3b15b86fa97fca295b5f41627ceb5cfc68d988255c7",
+    "https://esm.sh/@mui/material@7.3.1/CardMedia": "d863c1b558a68a7f8843510a7542f67d15dbaddf3d1f7f4edf07d67ca5fe9c64",
+    "https://esm.sh/@mui/material@7.3.1/Container": "c1085ac1f3dfb916e864539a01d25e490cbc296b5984071abac06aad39aa5989",
+    "https://esm.sh/@mui/material@7.3.1/Typography": "225cee7092f024a6853629a5f0481be261d0dcddfc99c441cdf7b90c4188637d",
+    "https://esm.sh/@mui/material@7.3.1/denonext/Button.mjs": "938d60f2c5502a634232ceac4fc84fc2636bafb69686a0352b2d4832e3bd61b9",
+    "https://esm.sh/@mui/material@7.3.1/denonext/ButtonBase/TouchRipple.mjs": "8cac52dfec85fc5109e99558da5108be9a2e9ecf2675a7323f4de90c98988f36",
+    "https://esm.sh/@mui/material@7.3.1/denonext/Card.mjs": "a7d4157a686733a1d8595d805ce796aa5a50003c99f84e2f22a8c54af9fb10cc",
+    "https://esm.sh/@mui/material@7.3.1/denonext/CardMedia.mjs": "7fa662b34fff385253d5cc0cd3d949b90342d7ec5abc4c3f06a663ea6bab8278",
+    "https://esm.sh/@mui/material@7.3.1/denonext/Container.mjs": "01b1842dff53959996fae7e59381ff56839b44ceb152c5246cb555c10ae7f4d0",
+    "https://esm.sh/@mui/material@7.3.1/denonext/Typography.mjs": "0ecf35f836fdf9ab8d1992f50a62f907f3b35585518101176c47ff3475aacf07",
+    "https://esm.sh/@mui/material@7.3.1/denonext/esm/ButtonBase/index.mjs": "a584f9db3042262122fc0d12eb2e6cf022b9b0f53c732bdf09abf8b52b817f2c",
+    "https://esm.sh/@mui/material@7.3.1/denonext/esm/CircularProgress/index.mjs": "bf0903767d8af4988146b1983858b322234eef985640a86e62ad3216bd0a6267",
+    "https://esm.sh/@mui/material@7.3.1/denonext/esm/Paper/index.mjs": "a19f7e1ac93c77a8c6bb43f17f0bb75e4d22a373990a77e36b90f4c538830121",
+    "https://esm.sh/@mui/material@7.3.1/denonext/styles.mjs": "0c7bf62e2c0564a15af04c9678814e6c1c23a445b001d199ddff98a14bd41e7f",
+    "https://esm.sh/@mui/material@7.3.1/styles": "917ea06c5492815ea116552aa3d85c940b5d3e204172dbaa51c65882393f99a9",
+    "https://esm.sh/@mui/private-theming@7.3.1/denonext/private-theming.mjs": "76e3f11b363536ba66ce798a35b3b0605d35c763c231c584f854c83a6c6125c3",
+    "https://esm.sh/@mui/private-theming@7.3.1?target=denonext": "d3b3b5f00e00c5b0a69b38460483e45886aebaf74446bc32ea02a6818a6e8134",
+    "https://esm.sh/@mui/styled-engine@7.3.1/denonext/styled-engine.mjs": "a90954ee2c56a7cd67e6d0a47c4a86bc9363bfd62bf2b30f4bfd4cd06087c08d",
+    "https://esm.sh/@mui/styled-engine@7.3.1?target=denonext": "d670867a334f919c12e1262aced2f8f90053ba7cf21d01ef39550e8a10759181",
+    "https://esm.sh/@mui/system@7.3.1/DefaultPropsProvider?target=denonext": "ae55ee26145b6e9b7a46faecb09599782ec24f90218a945f1844138d025ebcbf",
+    "https://esm.sh/@mui/system@7.3.1/InitColorSchemeScript?target=denonext": "48c3826d5057b4e02c31f89329f4b4b16d8a3c2d9533317ba32bbff863f2a0a3",
+    "https://esm.sh/@mui/system@7.3.1/colorManipulator?target=denonext": "fedeaeecfd8f4c8977443a93c6bffddfd45f9075d5ca1047df6fc0223534528a",
+    "https://esm.sh/@mui/system@7.3.1/createBreakpoints?target=denonext": "f6cef655d71dcf38a86a5f357634480425185ae2cfd8b5d857854f4e84c00ce2",
+    "https://esm.sh/@mui/system@7.3.1/createStyled?target=denonext": "580bd14c063afdf6d899b5c418f92c3506fe2ae083c1d2078540d5862ca70552",
+    "https://esm.sh/@mui/system@7.3.1/createTheme?target=denonext": "a78617ca3ae7b666b17b016f7673d5114bc17fe11cc969f25295924e79e363de",
+    "https://esm.sh/@mui/system@7.3.1/cssVars?target=denonext": "5e9338d882780ed22a8e7c38b10aafed7b6afc3dc3f29744dae795b71a2dece8",
+    "https://esm.sh/@mui/system@7.3.1/denonext/DefaultPropsProvider.mjs": "f24087074943fd0c9142deeb4d11dda9b973a2fbc122de6b5dad90ad7b598d79",
+    "https://esm.sh/@mui/system@7.3.1/denonext/InitColorSchemeScript.mjs": "ab4b8bc00a45f1f431051f0cd271410486e3b121692ade929667dd164ba777c6",
+    "https://esm.sh/@mui/system@7.3.1/denonext/colorManipulator.mjs": "b3b8683ed623e80b0c608f80ba7a8aa1c4e2be65b8b936612a000c5932d0ce2c",
+    "https://esm.sh/@mui/system@7.3.1/denonext/createBreakpoints.mjs": "2a28915f5f98120f8412c22bce0303add8078ae1757a3c42678864789616df87",
+    "https://esm.sh/@mui/system@7.3.1/denonext/createStyled.mjs": "496dd7a46bbe6d212f3dc15a113a2e2336ba6089f5ea02dd0d54351c86565c98",
+    "https://esm.sh/@mui/system@7.3.1/denonext/createTheme.mjs": "2dafd3eb18bc9c83ed540786eedc5b54d70421656557075802c4030c796a36a8",
+    "https://esm.sh/@mui/system@7.3.1/denonext/cssVars.mjs": "0102eb35bb78e191690d2efc9dc4c44830b8d8fe2ea21a048361958cc3813fb3",
+    "https://esm.sh/@mui/system@7.3.1/denonext/esm/Box/index.mjs": "06a04ffd5b06f9d7b56594b874249770fd810673be6fcce3faf786ada1ac52cc",
+    "https://esm.sh/@mui/system@7.3.1/denonext/esm/Container/index.mjs": "7b6aee0d565248ebf6302c21ab4239d30a9b6f372abe243e3c4efceb36f7be62",
+    "https://esm.sh/@mui/system@7.3.1/denonext/esm/GlobalStyles/index.mjs": "4c5aff3f7ec2c7d01bdfaac695aa6750a87dc26fee5c15ff629226b1893c3a27",
+    "https://esm.sh/@mui/system@7.3.1/denonext/esm/Stack/index.mjs": "782973ea1e9b4289e6a715a1daac6d24d117a54e43b60f51f03de0856b79a82b",
+    "https://esm.sh/@mui/system@7.3.1/denonext/esm/borders/index.mjs": "1abfe3a0026887c468ee320e0f3250a273de706192112938ea3f16f27bec6e45",
+    "https://esm.sh/@mui/system@7.3.1/denonext/esm/breakpoints/index.mjs": "63702b03f964e6470594e37e608289b7c89abd82adfa1149c311ad5c3e6a06c4",
+    "https://esm.sh/@mui/system@7.3.1/denonext/esm/createStyled/index.mjs": "19ea70ab0a479e671ee007542ce6cd1a1a967bb4c75dbdcad46fb16e96ce7cf5",
+    "https://esm.sh/@mui/system@7.3.1/denonext/esm/cssGrid/index.mjs": "4b8749ef28b7dc364826e20c493260c2741ab8f6614e9dc68643ba2779d61d4c",
+    "https://esm.sh/@mui/system@7.3.1/denonext/esm/display/index.mjs": "2f6941946655283b59d6928787d6d00824adffc0a8a445bf5dbff7e8d8951e34",
+    "https://esm.sh/@mui/system@7.3.1/denonext/esm/flexbox/index.mjs": "9c11d2bdfd66b68d61f4eef02dc92120bf450f76b9fc190baa2bd7e3efc7a631",
+    "https://esm.sh/@mui/system@7.3.1/denonext/esm/getThemeValue/index.mjs": "5e2b38462255d34730c76df4b5ff85e95f74b5b11f2daf92699d8e3ac961fd60",
+    "https://esm.sh/@mui/system@7.3.1/denonext/esm/palette/index.mjs": "25a5cd5f4c764d4d89e44b8ef3714747c330ba0c29018fa6b2d77edf53affcaa",
+    "https://esm.sh/@mui/system@7.3.1/denonext/esm/positions/index.mjs": "26f6ba8e555e2c4abe3a4b0f0f42cf8b86fa02e9083811522d552cb617bb9cde",
+    "https://esm.sh/@mui/system@7.3.1/denonext/esm/sizing/index.mjs": "a59b06ec0bd77c738ae9744ef52cb6f397126b6f102e07134192beda5e8f345b",
+    "https://esm.sh/@mui/system@7.3.1/denonext/esm/spacing/index.mjs": "ffbde6957e8ae10859f19536c44959f91a75a33ea2d11c3de5df5b8aa1597532",
+    "https://esm.sh/@mui/system@7.3.1/denonext/esm/style/index.mjs": "cf551c844501bd6211eea6087c6de50df149556efbc4bc41ee11beacac6c3d34",
+    "https://esm.sh/@mui/system@7.3.1/denonext/esm/typography/index.mjs": "3dd82966ef2386b8a04762041fb2e49a893d761a19beb57c6247434cf4adf36f",
+    "https://esm.sh/@mui/system@7.3.1/denonext/esm/useMediaQuery/index.mjs": "e04f472aba4d9662f93bd1403fe9c7d23982c2e841975c7e15b5f093e62ed123",
+    "https://esm.sh/@mui/system@7.3.1/denonext/esm/useTheme/index.mjs": "be6333dae28b39ef0e78f2a7f18025a33cb6d15550b0d54071a7651f47dfacc5",
+    "https://esm.sh/@mui/system@7.3.1/denonext/spacing.mjs": "2c23d806186a71c70ffaf07cdce276064f1aeb5f1687bddfb0069c97e1fd4e76",
+    "https://esm.sh/@mui/system@7.3.1/denonext/styleFunctionSx.mjs": "e5a4927529744dde688c05a16267d00d6949e8b53933d1916c44f51ce763a60f",
+    "https://esm.sh/@mui/system@7.3.1/denonext/system.mjs": "8daed14209de90a5e6d4b7961dc0063d12c7a3a9b815a359dad2094cb9f1a035",
+    "https://esm.sh/@mui/system@7.3.1/denonext/useThemeProps.mjs": "bb7b70612f9a3dd43fc5a5bc56a7b10a1cbe840f9c6fa0ce98605dc8080bfa2f",
+    "https://esm.sh/@mui/system@7.3.1/spacing?target=denonext": "3ec91d901662d82f16ce5f52339af20ea738b33b9f8d3e0c6db7e30c09dc29bd",
+    "https://esm.sh/@mui/system@7.3.1/styleFunctionSx?target=denonext": "03d504f86de1f4938fbe98e4c9bd73ad5b2b64f683f87801bb6da446efa2d2e8",
+    "https://esm.sh/@mui/system@7.3.1/useThemeProps?target=denonext": "f980702c4f019bcad7de55ff55a8a50d6bd9c7e8fb2e553a46985ec34c30f6a2",
+    "https://esm.sh/@mui/system@7.3.1?target=denonext": "aee4557b0580df1fb75760cf7dbeffd7a64dc85345cab0d9315a4331ed02c5f5",
+    "https://esm.sh/@mui/utils@7.3.1/ClassNameGenerator?target=denonext": "e4f80b5f15e5f84f9d5675c4d4dbd40e085db9631fb5618e2bcccd4f3c189c9c",
+    "https://esm.sh/@mui/utils@7.3.1/capitalize?target=denonext": "55cec556882617882f34899bef870973ba54e732605eef1cab4dc15fabee673d",
+    "https://esm.sh/@mui/utils@7.3.1/chainPropTypes?target=denonext": "f98c21468206f932be9057ca018b1fc99e6c59f8e30cb0e52be32556f3481050",
+    "https://esm.sh/@mui/utils@7.3.1/clamp?target=denonext": "0311aa3e5051c05952c1a3c44cff9eff335f67865bebc63a82abf71406439c5c",
+    "https://esm.sh/@mui/utils@7.3.1/composeClasses?target=denonext": "8816739a937176740ad5f881161bdc2b2e0434fa822d654d9387898bbedaf2c1",
+    "https://esm.sh/@mui/utils@7.3.1/createChainedFunction?target=denonext": "d623c648605d6245e0af0e7e7920ffe4673c9ea716384b463aff252041ec4a2b",
+    "https://esm.sh/@mui/utils@7.3.1/debounce?target=denonext": "ba476e833d8f37d59c900062950c4121dcded0aa1399b3d8bea7ef422c9bc039",
+    "https://esm.sh/@mui/utils@7.3.1/deepmerge?target=denonext": "2e22c02d08afac197e3b8f6f905446fc257572acd1d18e654fb27f944ef2f052",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/ClassNameGenerator.mjs": "f7dab2fbf68b5727f551a769ac01786209e043569862884b4ee1fdf9da0665ce",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/capitalize.mjs": "c4be22377891c0f55ba0970c226709415c807ce44917f5a214725c3bca395e73",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/chainPropTypes.mjs": "9762f09ac9b8c806dadccd30e068e5a3fd4f2b681951086b4bd9aedf97eda910",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/clamp.mjs": "f92a8ebbf106f1bac7aafcdc32d41ae8d531ae742b436748bcc39b35e38f8607",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/composeClasses.mjs": "161a9ded8f632d5608219ce172213cc2f99726757c0f602914230b5c780b6113",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/createChainedFunction.mjs": "fc2e4789de9c28d8165cbad3d5234941fe10c764c145ba63a97b2961f7768c23",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/debounce.mjs": "f706fe564a0f76b1679701dea9077f45863df8ecd8fcba01712ef556ef53874b",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/deepmerge.mjs": "45702e594e84f75ee9a5427ba37bcc3cb8c0cdfc7368be2baaecd6748a4f1940",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/deprecatedPropType.mjs": "1bf074adb2dc97daca6abc06a15356af5d382f2ec01e819c91585ab2b65a06b6",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/elementTypeAcceptingRef.mjs": "fc568459ea5b4d47a57ab5120a6a1427b41ed7c4f101d87c4aaf7ef3985f7d6f",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/esm/generateUtilityClass/index.mjs": "04288b994e3a3ec8ec2d4486fd9471dc7003566783fbe3565317dc7c8ccd58f0",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/exactProp.mjs": "0bbeca45e94c16b006dbdaab313b0368b7f48133bbfeff59663d003bee9ff6ee",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/formatMuiErrorMessage.mjs": "e9a68888beea6a220166f08c85d9ec73dc4ce0491e29e49594c888d00596eadd",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/generateUtilityClass.mjs": "9800122a8e3459da1c7907d22091e0f2f4ebd645419255b26738bb53eb2353ea",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/generateUtilityClasses.mjs": "86d5b634903889e8a6e7229894401486bcf097a6b08ae55a85e89e3e8ab9483b",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/getDisplayName.mjs": "cd3ea7453e2902569f5189b1913d721bc7b894f5e9cd457e37ca858b59dad0bb",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/integerPropType.mjs": "6ce62dc2c6e678982ec6ca1947cfe09016f55cb942fa0b934e5376219b9854b4",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/isFocusVisible.mjs": "3a8e22f7fecf4046e8a47ac370e707508aec742af3fe5834b919c9eb286dfc82",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/isMuiElement.mjs": "5ee79b918d84499994d50b5ac304f050d3e1c39071049e5190f86b1ae6eb7795",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/ownerDocument.mjs": "05279f8c320a4a75820b8a335a0f8187add5d44604f26aba92060e9aa7485367",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/ownerWindow.mjs": "007771017f3a9d58020e86786ca2ed6097dc64c3e7e46f794b3e7b34efcd4628",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/refType.mjs": "c05fd22a5beb575d9524dfe838fce834b761b288b165616de7d92e2c2155c88a",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/requirePropFactory.mjs": "53a27092adf5ed429d2417f1122ce41bd8708c7488fb63c523fed877055e5629",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/resolveProps.mjs": "2ce7012e7390c752e0a200ed6277b0bf11d20da58e51a171db122ab4a78e5e5a",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/setRef.mjs": "72cdf55b48f92cf73409f0f0ffc145b59ce9dd80c4266aa927abe83428247924",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/unsupportedProp.mjs": "c8728d3774772e83733918b74c87ff1c6f9ca78b4600020a0bf94b8e52605884",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/useControlled.mjs": "97ed459ebe2fb3e84f82c8d06b62383d384b162943d24e1833f35a4cfeb106f1",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/useEnhancedEffect.mjs": "0ed417f8c5ccc7a469ee8abf7e5e5589f7f7d16d2bcc644da2f05d96fea0f640",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/useEventCallback.mjs": "9b412a4f4af3b2b03973f3c76fbba2bba8bdc0e36a95c8efd73a403835a18f64",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/useForkRef.mjs": "b32a8ef52e39a072f4c5c15131bb691e80f188c0865b70d44d69bd954507cd51",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/useId.mjs": "66402aac6c507eb2165271d1802df3cb1dd4d3542442a7458cf8236fbf4ed81b",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/useLazyRef.mjs": "b7540e13327023eadf61eea94a929f369de77821451a7d17cf4ffd7052444686",
+    "https://esm.sh/@mui/utils@7.3.1/denonext/useTimeout.mjs": "227f36c48c5f24d6ab6a059954bddae30a2c2a75c73bf6208ef7b68e413b36e5",
+    "https://esm.sh/@mui/utils@7.3.1/deprecatedPropType?target=denonext": "d0b57d3ca422d547a763965943df9138e96622618e4cee537f89f8f64e247d66",
+    "https://esm.sh/@mui/utils@7.3.1/elementTypeAcceptingRef?target=denonext": "692461d8c1ef8b59581e539a927626c0b7b953e141a9050c0fa3fc57dc01c1ae",
+    "https://esm.sh/@mui/utils@7.3.1/exactProp?target=denonext": "8543a4fc3bd5516a669005edd5481c8f04220e46c90055b7a5948db9989cd84e",
+    "https://esm.sh/@mui/utils@7.3.1/formatMuiErrorMessage?target=denonext": "3518dcb6608ac7ea43b8b5489e79e35dd979d78f2703d731dfb9751b4a3d09e2",
+    "https://esm.sh/@mui/utils@7.3.1/generateUtilityClass?target=denonext": "6a61955800c868de26e0e27ee6ea2b6764d3acef9afa9ea439afb29171936510",
+    "https://esm.sh/@mui/utils@7.3.1/generateUtilityClasses?target=denonext": "8f8bb8415ed07e78a9280c684bc1e673ea5418196552c3fee3a30f6a114e7ae9",
+    "https://esm.sh/@mui/utils@7.3.1/getDisplayName?target=denonext": "eb83f44b3d995aba3dbfbb43ba5a67cedb6c19e5527f85bcbb21003ca254e99b",
+    "https://esm.sh/@mui/utils@7.3.1/integerPropType?target=denonext": "dd61b97b988c5032af67625f618037087a267fb32edad855508368d211e1938c",
+    "https://esm.sh/@mui/utils@7.3.1/isFocusVisible?target=denonext": "88075802b63871cf6796bff2dada0462a5f5ae35b463200a6048181312693003",
+    "https://esm.sh/@mui/utils@7.3.1/isMuiElement?target=denonext": "12c1497b13e80fa432361ac068bba494f59e4795f1f8367cc8b24c8ad6581db1",
+    "https://esm.sh/@mui/utils@7.3.1/ownerDocument?target=denonext": "b32770687478c5d0aa8ba99641c5ce10d9585d25d8f920c03e4ad5585c173153",
+    "https://esm.sh/@mui/utils@7.3.1/ownerWindow?target=denonext": "8ec8dcb027a2c6266d5bbf1d0bd41101fac86200de9669b1011945fde1594ba3",
+    "https://esm.sh/@mui/utils@7.3.1/refType?target=denonext": "bf864deef360fe0088e0c9bcfbe72db3128f7bdf9c80757317eab45fa3dffafb",
+    "https://esm.sh/@mui/utils@7.3.1/requirePropFactory?target=denonext": "0f72d79baf5d7fce93d6855ba7737f82b16bef7657ab8b53d2b75fe9d23ae11a",
+    "https://esm.sh/@mui/utils@7.3.1/resolveProps?target=denonext": "2161b94716684d6a2416cdd0354b08a3a85dc7dbf9cd4e994f11237bafe1a052",
+    "https://esm.sh/@mui/utils@7.3.1/setRef?target=denonext": "0a08887576b794241ced7ec8730650d2df41ebfe0a590bf600801fc836c2ce5e",
+    "https://esm.sh/@mui/utils@7.3.1/unsupportedProp?target=denonext": "8ce8d47b6bb0f76eeb991076466d7fbbded59c732006a34712c85e0a3213c7a3",
+    "https://esm.sh/@mui/utils@7.3.1/useControlled?target=denonext": "02ece615089826d60e04ab3b2f69166f8867ba17cc8d9e53134e964505ce743f",
+    "https://esm.sh/@mui/utils@7.3.1/useEnhancedEffect?target=denonext": "73ffe38db6443f67bfff7b075c2ca74ea45b24f5ae33bc56d7a1828330a48b0c",
+    "https://esm.sh/@mui/utils@7.3.1/useEventCallback?target=denonext": "49479f18443d70972f63514faa2f2f83c849e8ad03f6b7cce68e332e8135c6e9",
+    "https://esm.sh/@mui/utils@7.3.1/useForkRef?target=denonext": "d844e6a0243e3899a6468157b9793c57f8f16fbbce71e6751d3954bc12c4b5b6",
+    "https://esm.sh/@mui/utils@7.3.1/useId?target=denonext": "a0e78fe264890bc8a9c61485e579e8500129ba3bdfdabbaf68ab02efec03c722",
+    "https://esm.sh/@mui/utils@7.3.1/useLazyRef?target=denonext": "8b4c85469d7c5ae04696d62ff3577cccb8c49453ac7ab742fec6f64f4ffcfcf8",
+    "https://esm.sh/@mui/utils@7.3.1/useTimeout?target=denonext": "509417122ed345b53979ed34067c56b43ea7abc589135300617b9ecfe707bed9",
+    "https://esm.sh/clsx@2.1.1/denonext/clsx.mjs": "ed43dc59b4ff97eb73e7e4d4f61007e2e1028f346f2d6040436839e998e71d26",
+    "https://esm.sh/clsx@2.1.1?target=denonext": "1c5bcfafa10ae7e2ed2b2cd85ce4ddb2862831e1f7f30b7f09e2c55832784040",
+    "https://esm.sh/dom-helpers@5.2.1/addClass?target=denonext": "8a54203433b9003a197fbf8a52015b09ab624bb49c1bbc9d870a7c1f39f34729",
+    "https://esm.sh/dom-helpers@5.2.1/denonext/addClass.mjs": "e0c682b502452bfcaa381c4821ade4ee783f75416df218472c7978033443d795",
+    "https://esm.sh/dom-helpers@5.2.1/denonext/removeClass.mjs": "3332beff0d99962bcb7bd9dda81bb2acc4fd58dcc253540a2f032b545ce65409",
+    "https://esm.sh/dom-helpers@5.2.1/removeClass?target=denonext": "247048e9282847d9d4986429a068b69bae236e169f521010edd04d21da8878e4",
+    "https://esm.sh/hoist-non-react-statics@3.3.2/denonext/hoist-non-react-statics.mjs": "2ab8e3ce596acff3a6cd26318e3265a34d3fd95217e549bac09b0462475c9ca6",
+    "https://esm.sh/hoist-non-react-statics@3.3.2?target=denonext": "ee6d270f7f89db3ee8cb022593232645798a0b880452102a606b02760d8ab0b0",
+    "https://esm.sh/prop-types@15.8.1/denonext/prop-types.mjs": "cf48d191a1f2bf5177d68576a117d2b3abff5a285c2890fae66797ff841e922f",
+    "https://esm.sh/prop-types@15.8.1?target=denonext": "1165380d0a00a71fe5f09c2634849445cf47587de8e8dfec516081f953c503b6",
+    "https://esm.sh/react-dom@19.1.1/denonext/react-dom.mjs": "a31239e9832b73257ff344fb3d8292982ee25cbc1da5edab9ba81648c30f4abd",
+    "https://esm.sh/react-dom@19.1.1?target=denonext": "231e09cb6c839fdd7ed9c46b994c748c9a0f5c1c702d5a9c0205ad60979437ee",
+    "https://esm.sh/react-is@16.13.1/denonext/react-is.mjs": "b0f8465b0c54226e518d7a25ff8e4037768ee97ee43b61866a2a518dc0e58691",
+    "https://esm.sh/react-is@16.13.1?target=denonext": "137fc9bfc9a72c063d20ebe6b41eed1675f7fdf6d801f7870a770755f7dd060e",
+    "https://esm.sh/react-is@19.1.1/denonext/react-is.mjs": "07203f3ec0005c7e6558a71cd1a3a250d5b9e8004c7d72add658529476734e34",
+    "https://esm.sh/react-is@19.1.1?target=denonext": "ff46c52c3256f21551005894566b86cf1512e9a0e9afe1ec5f978e30d649d34d",
+    "https://esm.sh/react-transition-group@4.4.5/denonext/react-transition-group.mjs": "20ded46fbaf1b83ceb79d87f8d3985127fc4049ec362d3926fba92c81d6ff991",
+    "https://esm.sh/react-transition-group@4.4.5?target=denonext": "c0602ef43a00c251f4965415088720fb623e0b10d9d41ca63ffa0af01dd28325",
+    "https://esm.sh/react@19.1.1": "4583aedf2a721df5ea4aa7308de82b5bcbee12e5ed7910061940f7434982847d",
+    "https://esm.sh/react@19.1.1/denonext/jsx-runtime.mjs": "725c2f07b0ae1b880a8e091b569a7baff43d5560cddb7fe51a64c94463eec496",
+    "https://esm.sh/react@19.1.1/denonext/react.mjs": "588ff2562af9e974efdb79cc945049768bf5ee0252543fd8fb6a48472f3db587",
+    "https://esm.sh/react@19.1.1/jsx-runtime?target=denonext": "0baf62ea45676abb2a68daf420cc1ba2cc462a19be3dfa195330b1d0a37f84d7",
+    "https://esm.sh/react@19.1.1?target=denonext": "4583aedf2a721df5ea4aa7308de82b5bcbee12e5ed7910061940f7434982847d",
+    "https://esm.sh/stylis@4.2.0/denonext/stylis.mjs": "340e7efa7818150a093e8196908ce7816aa9ed25722ef0ef6ae0d8705dbc9347"
   },
   "workspace": {
     "dependencies": [
       "npm:@deno/vite-plugin@1",
+      "npm:@emotion/react@^11.14.0",
+      "npm:@emotion/styled@^11.14.1",
+      "npm:@mui/material@^7.3.1",
       "npm:@types/react-dom@^18.3.1",
       "npm:@types/react@^18.3.11",
       "npm:@vitejs/plugin-react@^4.3.3",
